@@ -61,11 +61,23 @@ ip -br -4 addr
 
 ## Actual Lab Results
 
-Pending verification of the latest terminal output.
+| Interface | Status | IPv4 Address |
+| --- | --- | --- |
+| lo | UNKNOWN | 127.0.0.1/8 |
+| eth0 | UP | 10.0.2.15/24 |
+| eth1 | UP | 10.10.1.10/24 |
+
+## Observations and Findings
+
+- I identified three network interfaces.
+- The lo interface is used for internal communication.
+- The eth0 and eth1 interfaces have private IPv4 addresses.
+- Both Ethernet interfaces are in the UP state.
+- The brief command makes IP addresses easier to read.
 
 ## Lab Evidence
 
-Screenshot to be added.
+![Lab 002 - IPv4 Address Identification](../lab-002-ip-address.png)
 
 ## Cybersecurity Relevance
 
