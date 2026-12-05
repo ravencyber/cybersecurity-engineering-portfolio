@@ -52,8 +52,7 @@ To build a career in cybersecurity engineering, contribute to protecting organiz
 | Project | Skills Demonstrated | Status |
 | --- | --- | --- |
 | [Lab 001 - Introduction to Networking](01-networking-fundamentals/introduction-to-networking.md) | Linux networking, IPv4 addressing, network interfaces, technical documentation | Completed |
-
-
+| [Lab 002 - IPv4 Address Identification](01-networking-fundamentals/ip-addresses.md) | IPv4, IPv6, Linux networking commands, IP address identification | Completed |
 ## Ethical Statement
 
 All security testing and practical exercises are conducted in authorized, controlled laboratory environments for educational and defensive security purposes.
