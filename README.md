@@ -47,7 +47,12 @@ To build a career in cybersecurity engineering, contribute to protecting organiz
 
 ## Hands-on Projects
 
-Completed projects, network diagrams, laboratory screenshots, technical reports, and security investigations will be published here as I progress through my training.
+### Networking Fundamentals
+
+| Project | Skills Demonstrated | Status |
+| --- | --- | --- |
+| [Lab 001 - Introduction to Networking](01-networking-fundamentals/introduction-to-networking.md) | Linux networking, IPv4 addressing, network interfaces, technical documentation | Completed |
+
 
 ## Ethical Statement
 
